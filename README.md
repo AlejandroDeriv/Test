@@ -14,6 +14,12 @@ App de muestra para **probar la API WebSocket clásica de Deriv** (`wss://ws.der
 
 ## Cómo usarla
 
+### Opción A: archivo único, sin instalar nada
+
+`npm run build:standalone` genera `dist-standalone/index.html`: un solo archivo con el HTML, el CSS y el JavaScript ya incrustados. Se abre con doble clic desde el disco (`file://`), sin Node ni servidor, y sirve tanto para el simulador como para conectar a Deriv.
+
+### Opción B: servidor de desarrollo
+
 ```bash
 npm install
 npm test
@@ -51,3 +57,4 @@ No subas tokens al repositorio. El campo es tipo password y los logs redactan `a
 | `npm run dev` | Vite en el puerto 5173 |
 | `npm test` | Tests del protocolo, validación y flujo demo |
 | `npm run build` | Build de producción |
+| `npm run build:standalone` | Archivo único `dist-standalone/index.html` para abrir con doble clic |
