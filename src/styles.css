@@ -127,9 +127,14 @@ button {
   cursor: pointer;
 }
 
-button:disabled {
-  opacity: 0.45;
+button:disabled,
+button.primary:disabled {
+  opacity: 1;
   cursor: not-allowed;
+  background: #1a222c;
+  border-color: var(--line);
+  color: var(--muted);
+  filter: none;
 }
 
 button.primary {

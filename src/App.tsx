@@ -51,6 +51,17 @@ export default function App() {
       onStatus(next, detail) {
         setStatus(next);
         setStatusDetail(detail);
+        if (next === "connecting" || next === "disconnected") {
+          setAuth(null);
+          setBalance(null);
+          setTick(null);
+          setProposal(null);
+          setLastBuy(null);
+          setOpenContract(null);
+          setPortfolio([]);
+          setNotice(null);
+          setError(null);
+        }
       },
       onAuthorize: setAuth,
       onTick: setTick,
